@@ -133,7 +133,7 @@ alias pRs='sudo pacman -Rs'
 alias pSy='sudo pacman -Syu'
 alias pull.sh='sh /home/nichloaschiu/WorkingDocument/profile/pull.sh'
 alias starttodesk='sudo systemctl start todeskd.service'
-alias vpm=sudo 'viewturbocore'
+alias vpm='sudo viewturbocore'
 
 
 
@@ -147,17 +147,18 @@ export GOPATH=/home/ubuntu/software/go
 export GOBIN=/bin
 export GOPROXY=https://goproxy.io,direct
 
+#Load local private environment variables
+[[ -f "$HOME/.secrets.zsh" ]] && source "$HOME/.secrets.zsh"
+
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-# export JAVA_HOME=/usr/lib/jvm/java-17-openjdk
-export JAVA_HOME=/usr/lib/jvm/java-8-openjdk
-export PATH=$JAVA_HOME/bin:$PATH
+# export JAVA_HOME=/usr/lib/jvm/java-8-openjdk
+# export PATH=$JAVA_HOME/bin:$PATH
+export JAVA_HOME=/usr/lib/jvm/java-27-openjdk
+export PATH="$JAVA_HOME/bin:$PATH"
 
 # 设置fcitx环境变量
 export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
 export XMODIFIERS="@im=fcitx"
-
-export JAVA_HOME=/usr/lib/jvm/java-25-openjdk
-export PATH=$JAVA_HOME/bin:$PATH:$PATH
