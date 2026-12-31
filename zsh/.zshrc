@@ -147,8 +147,12 @@ export GOPATH=/home/ubuntu/software/go
 export GOBIN=/bin
 export GOPROXY=https://goproxy.io,direct
 
-#Load local private environment variables
+# Load local private environment variables
 [[ -f "$HOME/.secrets.zsh" ]] && source "$HOME/.secrets.zsh"
+# .sercrets.zsh is a file that contains private environment variables, 
+# such as API keys or passwords. 
+# It is not tracked by version control and should be kept secret.
+# eg:OPENAI_API_KEY="your_api_key_here"
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
